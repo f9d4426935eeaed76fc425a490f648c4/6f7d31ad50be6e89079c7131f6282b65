@@ -1,0 +1,9 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.MovieSceneTracks.cpp.obj",
+		"Module.MovieSceneTracks.gen.1_of_3.cpp.obj",
+		"Module.MovieSceneTracks.gen.2_of_3.cpp.obj",
+		"Module.MovieSceneTracks.gen.3_of_3.cpp.obj"
+	]
+}

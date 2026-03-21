@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.GameMenuBuilder.cpp.obj",
+		"Module.GameMenuBuilder.gen.cpp.obj"
+	]
+}

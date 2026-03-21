@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.VectorVM.cpp.obj",
+		"Module.VectorVM.gen.cpp.obj"
+	]
+}

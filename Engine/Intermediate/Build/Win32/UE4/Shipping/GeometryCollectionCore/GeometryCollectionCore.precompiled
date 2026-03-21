@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\CoreUObject\\SharedPCH.CoreUObject.h.obj",
+		"Module.GeometryCollectionCore.cpp.obj",
+		"Module.GeometryCollectionCore.gen.cpp.obj"
+	]
+}

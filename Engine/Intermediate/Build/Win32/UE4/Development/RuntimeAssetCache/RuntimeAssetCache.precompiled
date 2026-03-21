@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.RuntimeAssetCache.cpp.obj",
+		"Module.RuntimeAssetCache.gen.cpp.obj"
+	]
+}

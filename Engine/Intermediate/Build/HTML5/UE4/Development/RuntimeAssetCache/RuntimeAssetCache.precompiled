@@ -1,0 +1,6 @@
+{
+	"OutputFiles": [
+		"Module.RuntimeAssetCache.cpp.bc",
+		"Module.RuntimeAssetCache.gen.cpp.bc"
+	]
+}

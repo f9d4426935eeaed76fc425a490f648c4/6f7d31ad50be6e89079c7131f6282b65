@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Slate\\SharedPCH.Slate.h.obj",
+		"Module.SlateReflector.cpp.obj",
+		"Module.SlateReflector.gen.cpp.obj"
+	]
+}

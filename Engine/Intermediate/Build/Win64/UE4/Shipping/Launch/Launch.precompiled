@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.Launch.cpp.obj",
+		"PCLaunch.rc.res"
+	]
+}

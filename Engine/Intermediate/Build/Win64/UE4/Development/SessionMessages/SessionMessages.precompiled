@@ -1,0 +1,8 @@
+{
+	"OutputFiles": [
+		"..\\CoreUObject\\SharedPCH.CoreUObject.h.obj",
+		"SessionMessagesModule.cpp.obj",
+		"SessionMessages.init.gen.cpp.obj",
+		"SessionServiceMessages.gen.cpp.obj"
+	]
+}

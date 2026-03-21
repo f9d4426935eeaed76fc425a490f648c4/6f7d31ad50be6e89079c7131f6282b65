@@ -1,0 +1,6 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.ProfilerService.cpp.obj"
+	]
+}

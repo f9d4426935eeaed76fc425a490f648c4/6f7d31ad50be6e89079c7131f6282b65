@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"ExternalRpcRegistry.cpp.bc",
+		"ExternalRpcRegistry.gen.cpp.bc",
+		"ExternalRpcRegistry.init.gen.cpp.bc"
+	]
+}

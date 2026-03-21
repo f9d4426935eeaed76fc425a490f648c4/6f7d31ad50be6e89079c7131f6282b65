@@ -1,0 +1,8 @@
+{
+	"OutputFiles": [
+		"..\\CoreUObject\\SharedPCH.CoreUObject.h.obj",
+		"Module.LiveCoding.cpp.obj",
+		"Module.LiveCoding.gen.cpp.obj",
+		"xxhash.c.obj"
+	]
+}

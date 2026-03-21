@@ -1,0 +1,17 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.GeometryCollectionEngine.cpp.obj",
+		"Module.GeometryCollectionEngine.gen.cpp.obj",
+		"GeometryCollectionComponent.ispc_avx2.obj",
+		"GeometryCollectionComponent.ispc_avx.obj",
+		"GeometryCollectionComponent.ispc_sse4.obj",
+		"GeometryCollectionComponent.ispc_sse2.obj",
+		"GeometryCollectionComponent.ispc.obj",
+		"GeometryCollectionSceneProxy.ispc_avx2.obj",
+		"GeometryCollectionSceneProxy.ispc_avx.obj",
+		"GeometryCollectionSceneProxy.ispc_sse4.obj",
+		"GeometryCollectionSceneProxy.ispc_sse2.obj",
+		"GeometryCollectionSceneProxy.ispc.obj"
+	]
+}

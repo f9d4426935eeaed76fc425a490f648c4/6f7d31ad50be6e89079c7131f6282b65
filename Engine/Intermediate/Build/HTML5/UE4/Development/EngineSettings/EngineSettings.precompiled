@@ -1,0 +1,13 @@
+{
+	"OutputFiles": [
+		"EngineSettingsModule.cpp.bc",
+		"ConsoleSettings.gen.cpp.bc",
+		"EngineSettings.init.gen.cpp.bc",
+		"GameMapsSettings.gen.cpp.bc",
+		"GameNetworkManagerSettings.gen.cpp.bc",
+		"GameSessionSettings.gen.cpp.bc",
+		"GeneralEngineSettings.gen.cpp.bc",
+		"GeneralProjectSettings.gen.cpp.bc",
+		"HudSettings.gen.cpp.bc"
+	]
+}

@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"AutomationMessagesModule.cpp.bc",
+		"AutomationMessages.init.gen.cpp.bc",
+		"AutomationWorkerMessages.gen.cpp.bc"
+	]
+}

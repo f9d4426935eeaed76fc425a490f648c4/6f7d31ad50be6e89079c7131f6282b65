@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.NavigationSystem.cpp.obj",
+		"Module.NavigationSystem.gen.cpp.obj"
+	]
+}

@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\CoreUObject\\SharedPCH.CoreUObject.h.obj",
+		"Module.AudioPlatformConfiguration.cpp.obj",
+		"Module.AudioPlatformConfiguration.gen.cpp.obj"
+	]
+}

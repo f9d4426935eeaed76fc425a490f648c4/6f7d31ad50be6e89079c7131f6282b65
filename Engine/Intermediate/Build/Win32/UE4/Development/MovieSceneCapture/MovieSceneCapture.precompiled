@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.MovieSceneCapture.cpp.obj",
+		"Module.MovieSceneCapture.gen.cpp.obj"
+	]
+}

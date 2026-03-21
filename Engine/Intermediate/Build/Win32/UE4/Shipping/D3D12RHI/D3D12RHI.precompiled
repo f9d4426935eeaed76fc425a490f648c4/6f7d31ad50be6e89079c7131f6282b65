@@ -1,0 +1,8 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.D3D12RHI.1_of_3.cpp.obj",
+		"Module.D3D12RHI.2_of_3.cpp.obj",
+		"Module.D3D12RHI.3_of_3.cpp.obj"
+	]
+}

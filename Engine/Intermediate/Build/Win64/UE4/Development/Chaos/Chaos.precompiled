@@ -1,0 +1,11 @@
+{
+	"OutputFiles": [
+		"..\\CoreUObject\\SharedPCH.CoreUObject.h.obj",
+		"Module.Chaos.cpp.obj",
+		"PBDCollisionConstraint.ispc_avx2.obj",
+		"PBDCollisionConstraint.ispc_avx.obj",
+		"PBDCollisionConstraint.ispc_sse4.obj",
+		"PBDCollisionConstraint.ispc_sse2.obj",
+		"PBDCollisionConstraint.ispc.obj"
+	]
+}

@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.LevelSequence.cpp.obj",
+		"Module.LevelSequence.gen.cpp.obj"
+	]
+}

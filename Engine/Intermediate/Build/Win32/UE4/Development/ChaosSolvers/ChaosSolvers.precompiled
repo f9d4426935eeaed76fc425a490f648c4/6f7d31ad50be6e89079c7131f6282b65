@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\CoreUObject\\SharedPCH.CoreUObject.h.obj",
+		"Module.ChaosSolvers.cpp.obj",
+		"Module.ChaosSolvers.gen.cpp.obj"
+	]
+}

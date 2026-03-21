@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Slate\\SharedPCH.Slate.h.obj",
+		"Module.FriendsAndChat.cpp.obj",
+		"Module.FriendsAndChat.gen.cpp.obj"
+	]
+}

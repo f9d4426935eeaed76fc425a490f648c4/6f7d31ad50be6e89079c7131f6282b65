@@ -1,0 +1,14 @@
+{
+	"OutputFiles": [
+		"Module.Voronoi.cpp.bc",
+		"cell.cc.bc",
+		"container.cc.bc",
+		"container_prd.cc.bc",
+		"c_loops.cc.bc",
+		"pre_container.cc.bc",
+		"unitcell.cc.bc",
+		"v_base.cc.bc",
+		"v_compute.cc.bc",
+		"wall.cc.bc"
+	]
+}

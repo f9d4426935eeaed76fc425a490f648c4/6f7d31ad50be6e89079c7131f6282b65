@@ -1,0 +1,9 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.AugmentedReality.cpp.obj",
+		"Module.AugmentedReality.gen.1_of_3.cpp.obj",
+		"Module.AugmentedReality.gen.2_of_3.cpp.obj",
+		"Module.AugmentedReality.gen.3_of_3.cpp.obj"
+	]
+}

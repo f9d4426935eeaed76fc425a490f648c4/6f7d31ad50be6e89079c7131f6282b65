@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.ClothingSystemRuntime.cpp.obj",
+		"Module.ClothingSystemRuntime.gen.cpp.obj"
+	]
+}

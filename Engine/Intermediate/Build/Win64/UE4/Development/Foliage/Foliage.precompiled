@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.Foliage.cpp.obj",
+		"Module.Foliage.gen.cpp.obj"
+	]
+}

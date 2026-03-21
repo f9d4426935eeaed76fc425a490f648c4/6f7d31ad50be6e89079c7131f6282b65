@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"AnalyticsVisualEditing.cpp.bc",
+		"AnalyticsSettings.gen.cpp.bc",
+		"AnalyticsVisualEditing.init.gen.cpp.bc"
+	]
+}

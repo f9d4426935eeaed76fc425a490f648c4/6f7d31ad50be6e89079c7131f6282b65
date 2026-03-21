@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.GameplayDebugger.cpp.obj",
+		"Module.GameplayDebugger.gen.cpp.obj"
+	]
+}

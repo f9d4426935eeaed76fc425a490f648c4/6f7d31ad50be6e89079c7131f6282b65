@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.TimeManagement.cpp.obj",
+		"Module.TimeManagement.gen.cpp.obj"
+	]
+}

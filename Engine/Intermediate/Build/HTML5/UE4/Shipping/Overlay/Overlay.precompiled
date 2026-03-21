@@ -1,0 +1,6 @@
+{
+	"OutputFiles": [
+		"Module.Overlay.cpp.bc",
+		"Module.Overlay.gen.cpp.bc"
+	]
+}

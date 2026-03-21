@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\CoreUObject\\SharedPCH.CoreUObject.h.obj",
+		"Module.LiveLinkInterface.cpp.obj",
+		"Module.LiveLinkInterface.gen.cpp.obj"
+	]
+}

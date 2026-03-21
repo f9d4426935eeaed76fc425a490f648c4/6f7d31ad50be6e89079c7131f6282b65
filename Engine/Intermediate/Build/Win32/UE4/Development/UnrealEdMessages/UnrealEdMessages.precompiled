@@ -1,0 +1,9 @@
+{
+	"OutputFiles": [
+		"..\\CoreUObject\\SharedPCH.CoreUObject.h.obj",
+		"UnrealEdMessagesModule.cpp.obj",
+		"AssetEditorMessages.gen.cpp.obj",
+		"FileServerMessages.gen.cpp.obj",
+		"UnrealEdMessages.init.gen.cpp.obj"
+	]
+}

@@ -1,0 +1,6 @@
+{
+	"OutputFiles": [
+		"Module.ImageWrapper.cpp.bc",
+		"Module.ImageWrapper.gen.cpp.bc"
+	]
+}

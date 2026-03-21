@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Slate\\SharedPCH.Slate.h.obj",
+		"Module.EditorStyle.cpp.obj",
+		"Module.EditorStyle.gen.cpp.obj"
+	]
+}

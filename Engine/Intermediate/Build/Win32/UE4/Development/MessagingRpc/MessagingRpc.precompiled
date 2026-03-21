@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\CoreUObject\\SharedPCH.CoreUObject.h.obj",
+		"Module.MessagingRpc.cpp.obj",
+		"Module.MessagingRpc.gen.cpp.obj"
+	]
+}

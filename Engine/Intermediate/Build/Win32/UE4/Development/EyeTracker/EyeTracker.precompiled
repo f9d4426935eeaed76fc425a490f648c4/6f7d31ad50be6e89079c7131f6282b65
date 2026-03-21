@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.EyeTracker.cpp.obj",
+		"Module.EyeTracker.gen.cpp.obj"
+	]
+}

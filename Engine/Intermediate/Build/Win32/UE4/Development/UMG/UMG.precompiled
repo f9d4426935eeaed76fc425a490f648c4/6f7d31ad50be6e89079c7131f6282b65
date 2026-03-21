@@ -1,0 +1,15 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.UMG.cpp.obj",
+		"Module.UMG.gen.1_of_9.cpp.obj",
+		"Module.UMG.gen.2_of_9.cpp.obj",
+		"Module.UMG.gen.3_of_9.cpp.obj",
+		"Module.UMG.gen.4_of_9.cpp.obj",
+		"Module.UMG.gen.5_of_9.cpp.obj",
+		"Module.UMG.gen.6_of_9.cpp.obj",
+		"Module.UMG.gen.7_of_9.cpp.obj",
+		"Module.UMG.gen.8_of_9.cpp.obj",
+		"Module.UMG.gen.9_of_9.cpp.obj"
+	]
+}

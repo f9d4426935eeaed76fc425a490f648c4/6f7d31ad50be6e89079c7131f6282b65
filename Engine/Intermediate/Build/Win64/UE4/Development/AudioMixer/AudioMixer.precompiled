@@ -1,0 +1,8 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.AudioMixer.1_of_2.cpp.obj",
+		"Module.AudioMixer.2_of_2.cpp.obj",
+		"Module.AudioMixer.gen.cpp.obj"
+	]
+}

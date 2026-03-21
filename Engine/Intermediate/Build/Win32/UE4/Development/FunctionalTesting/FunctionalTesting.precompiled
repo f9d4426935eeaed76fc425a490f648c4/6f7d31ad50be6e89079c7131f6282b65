@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.FunctionalTesting.cpp.obj",
+		"Module.FunctionalTesting.gen.cpp.obj"
+	]
+}

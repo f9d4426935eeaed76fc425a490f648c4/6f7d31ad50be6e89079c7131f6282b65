@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\CoreUObject\\SharedPCH.CoreUObject.h.obj",
+		"Module.InputCore.cpp.obj",
+		"Module.InputCore.gen.cpp.obj"
+	]
+}

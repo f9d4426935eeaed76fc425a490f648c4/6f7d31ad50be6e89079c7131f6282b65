@@ -1,0 +1,6 @@
+{
+	"OutputFiles": [
+		"Module.JsonUtilities.cpp.bc",
+		"Module.JsonUtilities.gen.cpp.bc"
+	]
+}

@@ -1,0 +1,6 @@
+{
+	"OutputFiles": [
+		"Module.PacketHandler.cpp.bc",
+		"Module.PacketHandler.gen.cpp.bc"
+	]
+}

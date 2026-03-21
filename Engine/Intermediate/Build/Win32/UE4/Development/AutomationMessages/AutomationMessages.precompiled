@@ -1,0 +1,8 @@
+{
+	"OutputFiles": [
+		"..\\CoreUObject\\SharedPCH.CoreUObject.h.obj",
+		"AutomationMessagesModule.cpp.obj",
+		"AutomationMessages.init.gen.cpp.obj",
+		"AutomationWorkerMessages.gen.cpp.obj"
+	]
+}

@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Slate\\SharedPCH.Slate.h.obj",
+		"Module.WebBrowser.cpp.obj",
+		"Module.WebBrowser.gen.cpp.obj"
+	]
+}

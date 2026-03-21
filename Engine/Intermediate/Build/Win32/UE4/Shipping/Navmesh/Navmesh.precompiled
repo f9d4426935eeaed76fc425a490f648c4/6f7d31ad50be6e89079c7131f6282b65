@@ -1,0 +1,8 @@
+{
+	"OutputFiles": [
+		"..\\Core\\SharedPCH.Core.h.obj",
+		"Module.Navmesh.1_of_3.cpp.obj",
+		"Module.Navmesh.2_of_3.cpp.obj",
+		"Module.Navmesh.3_of_3.cpp.obj"
+	]
+}

@@ -1,0 +1,10 @@
+{
+	"OutputFiles": [
+		"Module.AnimGraphRuntime.1_of_2.cpp.bc",
+		"Module.AnimGraphRuntime.2_of_2.cpp.bc",
+		"Module.AnimGraphRuntime.gen.1_of_4.cpp.bc",
+		"Module.AnimGraphRuntime.gen.2_of_4.cpp.bc",
+		"Module.AnimGraphRuntime.gen.3_of_4.cpp.bc",
+		"Module.AnimGraphRuntime.gen.4_of_4.cpp.bc"
+	]
+}

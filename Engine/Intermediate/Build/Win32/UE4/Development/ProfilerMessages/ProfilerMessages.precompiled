@@ -1,0 +1,8 @@
+{
+	"OutputFiles": [
+		"..\\CoreUObject\\SharedPCH.CoreUObject.h.obj",
+		"ProfilerMessagesModule.cpp.obj",
+		"ProfilerMessages.init.gen.cpp.obj",
+		"ProfilerServiceMessages.gen.cpp.obj"
+	]
+}

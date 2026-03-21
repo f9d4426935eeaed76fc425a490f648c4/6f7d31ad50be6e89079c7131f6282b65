@@ -1,0 +1,10 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.AnimGraphRuntime.cpp.obj",
+		"Module.AnimGraphRuntime.gen.1_of_4.cpp.obj",
+		"Module.AnimGraphRuntime.gen.2_of_4.cpp.obj",
+		"Module.AnimGraphRuntime.gen.3_of_4.cpp.obj",
+		"Module.AnimGraphRuntime.gen.4_of_4.cpp.obj"
+	]
+}

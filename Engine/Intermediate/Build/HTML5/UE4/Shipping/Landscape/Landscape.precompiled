@@ -1,0 +1,11 @@
+{
+	"OutputFiles": [
+		"Module.Landscape.1_of_4.cpp.bc",
+		"Module.Landscape.2_of_4.cpp.bc",
+		"Module.Landscape.3_of_4.cpp.bc",
+		"Module.Landscape.4_of_4.cpp.bc",
+		"Module.Landscape.gen.1_of_3.cpp.bc",
+		"Module.Landscape.gen.2_of_3.cpp.bc",
+		"Module.Landscape.gen.3_of_3.cpp.bc"
+	]
+}

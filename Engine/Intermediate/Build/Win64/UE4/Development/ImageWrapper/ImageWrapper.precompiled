@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"PCH.ImageWrapper.h.obj",
+		"Module.ImageWrapper.cpp.obj",
+		"Module.ImageWrapper.gen.cpp.obj"
+	]
+}

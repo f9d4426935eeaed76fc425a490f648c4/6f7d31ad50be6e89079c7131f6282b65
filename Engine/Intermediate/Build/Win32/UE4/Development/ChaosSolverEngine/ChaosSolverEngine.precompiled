@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.ChaosSolverEngine.cpp.obj",
+		"Module.ChaosSolverEngine.gen.cpp.obj"
+	]
+}

@@ -1,0 +1,8 @@
+{
+	"OutputFiles": [
+		"..\\CoreUObject\\SharedPCH.CoreUObject.h.obj",
+		"ExternalRpcRegistry.cpp.obj",
+		"ExternalRpcRegistry.gen.cpp.obj",
+		"ExternalRpcRegistry.init.gen.cpp.obj"
+	]
+}

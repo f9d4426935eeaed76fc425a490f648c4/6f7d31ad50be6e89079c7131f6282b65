@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.ImageWriteQueue.cpp.obj",
+		"Module.ImageWriteQueue.gen.cpp.obj"
+	]
+}

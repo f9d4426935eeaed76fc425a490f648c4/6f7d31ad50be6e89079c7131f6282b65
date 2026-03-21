@@ -1,0 +1,6 @@
+{
+	"OutputFiles": [
+		"Module.BlueprintRuntime.cpp.bc",
+		"Module.BlueprintRuntime.gen.cpp.bc"
+	]
+}
