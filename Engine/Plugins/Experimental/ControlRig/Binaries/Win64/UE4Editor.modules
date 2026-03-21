@@ -1,0 +1,9 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"ControlRig": "UE4Editor-ControlRig.dll",
+		"ControlRigDeveloper": "UE4Editor-ControlRigDeveloper.dll",
+		"ControlRigEditor": "UE4Editor-ControlRigEditor.dll"
+	}
+}

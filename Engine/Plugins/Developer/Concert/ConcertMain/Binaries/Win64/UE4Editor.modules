@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"Concert": "UE4Editor-Concert.dll",
+		"ConcertTransport": "UE4Editor-ConcertTransport.dll"
+	}
+}

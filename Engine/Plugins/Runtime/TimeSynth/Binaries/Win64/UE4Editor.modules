@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"TimeSynth": "UE4Editor-TimeSynth.dll",
+		"TimeSynthEditor": "UE4Editor-TimeSynthEditor.dll"
+	}
+}

@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\..\\..\\..\\..\\..\\..\\Intermediate\\Build\\Win64\\UE4\\Development\\Engine\\SharedPCH.Engine.NonOptimized.h.obj",
+		"Module.Spatialization.cpp.obj",
+		"Module.Spatialization.gen.cpp.obj"
+	]
+}

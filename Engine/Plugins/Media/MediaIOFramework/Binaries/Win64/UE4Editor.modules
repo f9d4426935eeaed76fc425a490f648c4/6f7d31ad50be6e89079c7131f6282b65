@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"MediaIOCore": "UE4Editor-MediaIOCore.dll",
+		"MediaIOEditor": "UE4Editor-MediaIOEditor.dll"
+	}
+}

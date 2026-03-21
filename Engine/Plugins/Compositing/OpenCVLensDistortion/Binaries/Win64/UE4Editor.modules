@@ -1,0 +1,9 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"OpenCVHelper": "UE4Editor-OpenCVHelper.dll",
+		"OpenCVLensCalibration": "UE4Editor-OpenCVLensCalibration.dll",
+		"OpenCVLensDistortion": "UE4Editor-OpenCVLensDistortion.dll"
+	}
+}

@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"LightPropagationVolumeEditor": "UE4Editor-LightPropagationVolumeEditor.dll",
+		"LightPropagationVolumeRuntime": "UE4Editor-LightPropagationVolumeRuntime.dll"
+	}
+}

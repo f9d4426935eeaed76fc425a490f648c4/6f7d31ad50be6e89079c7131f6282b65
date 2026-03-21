@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"CryptoKeys": "UE4Editor-CryptoKeys.dll",
+		"CryptoKeysOpenSSL": "UE4Editor-CryptoKeysOpenSSL.dll"
+	}
+}

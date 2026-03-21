@@ -1,0 +1,13 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\..\\..\\..\\..\\..\\..\\Intermediate\\Build\\Win32\\UE4\\Shipping\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.Niagara.1_of_4.cpp.obj",
+		"Module.Niagara.2_of_4.cpp.obj",
+		"Module.Niagara.3_of_4.cpp.obj",
+		"Module.Niagara.4_of_4.cpp.obj",
+		"Module.Niagara.gen.1_of_4.cpp.obj",
+		"Module.Niagara.gen.2_of_4.cpp.obj",
+		"Module.Niagara.gen.3_of_4.cpp.obj",
+		"Module.Niagara.gen.4_of_4.cpp.obj"
+	]
+}

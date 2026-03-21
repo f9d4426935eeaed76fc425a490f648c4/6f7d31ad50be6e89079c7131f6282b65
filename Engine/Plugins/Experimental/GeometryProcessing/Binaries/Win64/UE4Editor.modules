@@ -1,0 +1,11 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"DynamicMesh": "UE4Editor-DynamicMesh.dll",
+		"GeometricObjects": "UE4Editor-GeometricObjects.dll",
+		"GeometryAlgorithms": "UE4Editor-GeometryAlgorithms.dll",
+		"MeshConversion": "UE4Editor-MeshConversion.dll",
+		"MeshSolverUtilities": "UE4Editor-MeshSolverUtilities.dll"
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\..\\..\\..\\..\\..\\..\\Intermediate\\Build\\Win64\\UE4\\Shipping\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.ControlRig.cpp.obj",
+		"Module.ControlRig.gen.1_of_7.cpp.obj",
+		"Module.ControlRig.gen.2_of_7.cpp.obj",
+		"Module.ControlRig.gen.3_of_7.cpp.obj",
+		"Module.ControlRig.gen.4_of_7.cpp.obj",
+		"Module.ControlRig.gen.5_of_7.cpp.obj",
+		"Module.ControlRig.gen.6_of_7.cpp.obj",
+		"Module.ControlRig.gen.7_of_7.cpp.obj"
+	]
+}

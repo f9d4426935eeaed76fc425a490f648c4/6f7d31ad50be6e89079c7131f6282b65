@@ -1,0 +1,10 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"GeometryCollectionEditor": "UE4Editor-GeometryCollectionEditor.dll",
+		"GeometryCollectionExampleCore": "UE4Editor-GeometryCollectionExampleCore.dll",
+		"GeometryCollectionSequencer": "UE4Editor-GeometryCollectionSequencer.dll",
+		"GeometryCollectionTracks": "UE4Editor-GeometryCollectionTracks.dll"
+	}
+}

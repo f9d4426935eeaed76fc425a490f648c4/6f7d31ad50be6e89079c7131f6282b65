@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"ActorSequence": "UE4Editor-ActorSequence.dll",
+		"ActorSequenceEditor": "UE4Editor-ActorSequenceEditor.dll"
+	}
+}

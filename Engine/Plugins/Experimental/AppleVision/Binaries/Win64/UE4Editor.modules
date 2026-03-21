@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"AppleVision": "UE4Editor-AppleVision.dll",
+		"AppleVisionBlueprintSupport": "UE4Editor-AppleVisionBlueprintSupport.dll"
+	}
+}

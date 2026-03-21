@@ -1,0 +1,7 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"AudioCaptureTimecodeProvider": "UE4Editor-AudioCaptureTimecodeProvider.dll"
+	}
+}

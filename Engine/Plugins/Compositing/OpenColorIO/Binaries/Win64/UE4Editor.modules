@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"OpenColorIO": "UE4Editor-OpenColorIO.dll",
+		"OpenColorIOEditor": "UE4Editor-OpenColorIOEditor.dll"
+	}
+}

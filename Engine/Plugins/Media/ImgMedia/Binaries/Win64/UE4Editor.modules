@@ -1,0 +1,10 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"ImgMedia": "UE4Editor-ImgMedia.dll",
+		"ImgMediaEditor": "UE4Editor-ImgMediaEditor.dll",
+		"ImgMediaFactory": "UE4Editor-ImgMediaFactory.dll",
+		"OpenExrWrapper": "UE4Editor-OpenExrWrapper.dll"
+	}
+}

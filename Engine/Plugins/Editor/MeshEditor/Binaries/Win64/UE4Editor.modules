@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"MeshEditor": "UE4Editor-MeshEditor.dll",
+		"PolygonModeling": "UE4Editor-PolygonModeling.dll"
+	}
+}

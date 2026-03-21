@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"PlatformCrypto": "UE4Editor-PlatformCrypto.dll",
+		"PlatformCryptoOpenSSL": "UE4Editor-PlatformCryptoOpenSSL.dll"
+	}
+}

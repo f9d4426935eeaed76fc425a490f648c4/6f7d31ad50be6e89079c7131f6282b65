@@ -1,0 +1,6 @@
+{
+	"OutputFiles": [
+		"Module.LiveLink.cpp.bc",
+		"Module.LiveLink.gen.cpp.bc"
+	]
+}

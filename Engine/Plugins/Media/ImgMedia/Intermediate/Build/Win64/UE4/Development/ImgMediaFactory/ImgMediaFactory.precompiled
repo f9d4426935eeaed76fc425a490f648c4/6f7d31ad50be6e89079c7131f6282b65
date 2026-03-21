@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\..\\..\\..\\..\\..\\..\\Intermediate\\Build\\Win64\\UE4\\Development\\CoreUObject\\SharedPCH.CoreUObject.h.obj",
+		"Module.ImgMediaFactory.cpp.obj",
+		"Module.ImgMediaFactory.gen.cpp.obj"
+	]
+}

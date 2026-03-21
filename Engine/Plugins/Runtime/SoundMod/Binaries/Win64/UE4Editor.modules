@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"SoundMod": "UE4Editor-SoundMod.dll",
+		"SoundModImporter": "UE4Editor-SoundModImporter.dll"
+	}
+}

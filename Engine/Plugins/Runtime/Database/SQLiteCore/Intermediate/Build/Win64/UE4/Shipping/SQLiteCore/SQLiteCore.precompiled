@@ -1,0 +1,10 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\Intermediate\\Build\\Win64\\UE4\\Shipping\\Core\\SharedPCH.Core.NoUndef.h.obj",
+		"SQLiteCore.cpp.obj",
+		"SQLiteDatabase.cpp.obj",
+		"SQLiteEmbeddedPlatform.cpp.obj",
+		"SQLitePreparedStatement.cpp.obj",
+		"SQLiteEmbedded.c.obj"
+	]
+}

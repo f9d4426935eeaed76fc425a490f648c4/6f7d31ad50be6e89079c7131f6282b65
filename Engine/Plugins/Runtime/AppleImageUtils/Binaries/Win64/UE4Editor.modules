@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"AppleImageUtils": "UE4Editor-AppleImageUtils.dll",
+		"AppleImageUtilsBlueprintSupport": "UE4Editor-AppleImageUtilsBlueprintSupport.dll"
+	}
+}

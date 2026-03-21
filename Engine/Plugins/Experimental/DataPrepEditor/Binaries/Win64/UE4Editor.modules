@@ -1,0 +1,9 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"DataprepCore": "UE4Editor-DataprepCore.dll",
+		"DataprepEditor": "UE4Editor-DataprepEditor.dll",
+		"DataprepLibraries": "UE4Editor-DataprepLibraries.dll"
+	}
+}

@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"SignificanceManager.cpp.bc",
+		"SignificanceManager.gen.cpp.bc",
+		"SignificanceManager.init.gen.cpp.bc"
+	]
+}

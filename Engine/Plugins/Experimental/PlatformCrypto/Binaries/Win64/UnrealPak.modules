@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"PlatformCrypto": "UnrealPak-PlatformCrypto.dll",
+		"PlatformCryptoOpenSSL": "UnrealPak-PlatformCryptoOpenSSL.dll"
+	}
+}

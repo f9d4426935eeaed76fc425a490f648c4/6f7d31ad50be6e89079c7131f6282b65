@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"FacialAnimation": "UE4Editor-FacialAnimation.dll",
+		"FacialAnimationEditor": "UE4Editor-FacialAnimationEditor.dll"
+	}
+}

@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\..\\..\\..\\..\\..\\Intermediate\\Build\\Win64\\UE4\\Shipping\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.ScriptPlugin.cpp.obj",
+		"Module.ScriptPlugin.gen.cpp.obj"
+	]
+}

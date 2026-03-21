@@ -1,0 +1,6 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\..\\..\\..\\..\\..\\..\\Intermediate\\Build\\Win32\\UE4\\Shipping\\CoreUObject\\SharedPCH.CoreUObject.h.obj",
+		"Module.GeometryCollectionExampleCore.cpp.obj"
+	]
+}

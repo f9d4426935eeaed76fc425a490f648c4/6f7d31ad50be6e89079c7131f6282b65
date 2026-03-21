@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"PFMExporter": "UE4Editor-PFMExporter.dll",
+		"WarpUtils": "UE4Editor-WarpUtils.dll"
+	}
+}

@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"DatasmithContent": "UE4Editor-DatasmithContent.dll",
+		"DatasmithContentEditor": "UE4Editor-DatasmithContentEditor.dll"
+	}
+}

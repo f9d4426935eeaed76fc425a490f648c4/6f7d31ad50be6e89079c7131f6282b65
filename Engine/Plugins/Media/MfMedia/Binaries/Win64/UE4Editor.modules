@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"MfMediaEditor": "UE4Editor-MfMediaEditor.dll",
+		"MfMediaFactory": "UE4Editor-MfMediaFactory.dll"
+	}
+}

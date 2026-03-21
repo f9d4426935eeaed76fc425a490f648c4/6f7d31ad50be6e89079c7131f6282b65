@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"MediaFrameworkUtilities": "UE4Editor-MediaFrameworkUtilities.dll",
+		"MediaFrameworkUtilitiesEditor": "UE4Editor-MediaFrameworkUtilitiesEditor.dll"
+	}
+}

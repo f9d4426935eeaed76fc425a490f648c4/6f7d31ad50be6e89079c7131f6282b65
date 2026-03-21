@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\..\\..\\..\\..\\..\\..\\Intermediate\\Build\\Win64\\UE4\\Shipping\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.ChaosCloth.cpp.obj",
+		"Module.ChaosCloth.gen.cpp.obj"
+	]
+}

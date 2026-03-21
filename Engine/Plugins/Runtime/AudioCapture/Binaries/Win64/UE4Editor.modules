@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"AudioCapture": "UE4Editor-AudioCapture.dll",
+		"AudioCaptureEditor": "UE4Editor-AudioCaptureEditor.dll"
+	}
+}

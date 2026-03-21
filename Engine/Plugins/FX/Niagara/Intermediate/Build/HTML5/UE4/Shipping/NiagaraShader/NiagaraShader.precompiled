@@ -1,0 +1,6 @@
+{
+	"OutputFiles": [
+		"Module.NiagaraShader.cpp.bc",
+		"Module.NiagaraShader.gen.cpp.bc"
+	]
+}

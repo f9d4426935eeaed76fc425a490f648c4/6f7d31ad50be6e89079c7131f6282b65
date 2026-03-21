@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"RemoteControl": "UE4Editor-RemoteControl.dll",
+		"WebRemoteControl": "UE4Editor-WebRemoteControl.dll"
+	}
+}

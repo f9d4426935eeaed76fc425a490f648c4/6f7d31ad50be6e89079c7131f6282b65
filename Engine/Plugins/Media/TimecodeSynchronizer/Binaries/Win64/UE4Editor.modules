@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"TimecodeSynchronizer": "UE4Editor-TimecodeSynchronizer.dll",
+		"TimecodeSynchronizerEditor": "UE4Editor-TimecodeSynchronizerEditor.dll"
+	}
+}

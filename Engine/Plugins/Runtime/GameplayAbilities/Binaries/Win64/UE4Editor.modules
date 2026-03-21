@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"GameplayAbilities": "UE4Editor-GameplayAbilities.dll",
+		"GameplayAbilitiesEditor": "UE4Editor-GameplayAbilitiesEditor.dll"
+	}
+}

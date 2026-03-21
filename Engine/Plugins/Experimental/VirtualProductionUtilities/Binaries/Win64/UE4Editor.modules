@@ -1,0 +1,10 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"VPBookmark": "UE4Editor-VPBookmark.dll",
+		"VPBookmarkEditor": "UE4Editor-VPBookmarkEditor.dll",
+		"VPUtilities": "UE4Editor-VPUtilities.dll",
+		"VPUtilitiesEditor": "UE4Editor-VPUtilitiesEditor.dll"
+	}
+}

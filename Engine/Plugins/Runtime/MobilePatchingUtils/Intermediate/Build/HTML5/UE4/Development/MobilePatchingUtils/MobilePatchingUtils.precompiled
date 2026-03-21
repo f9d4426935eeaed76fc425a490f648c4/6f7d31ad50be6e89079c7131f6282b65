@@ -1,0 +1,6 @@
+{
+	"OutputFiles": [
+		"Module.MobilePatchingUtils.cpp.bc",
+		"Module.MobilePatchingUtils.gen.cpp.bc"
+	]
+}

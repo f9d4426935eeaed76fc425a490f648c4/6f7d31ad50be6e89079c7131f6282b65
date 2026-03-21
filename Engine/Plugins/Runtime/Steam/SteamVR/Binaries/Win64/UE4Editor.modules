@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"SteamVR": "UE4Editor-SteamVR.dll",
+		"SteamVRController": "UE4Editor-SteamVRController.dll"
+	}
+}

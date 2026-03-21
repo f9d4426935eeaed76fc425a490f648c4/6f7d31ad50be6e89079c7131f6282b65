@@ -1,0 +1,732 @@
+// Copyright 1998-2019 Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/ObjectMacros.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+#ifdef DATAPREPLIBRARIES_DataprepOperations_generated_h
+#error "DataprepOperations.generated.h already included, missing '#pragma once' in DataprepOperations.h"
+#endif
+#define DATAPREPLIBRARIES_DataprepOperations_generated_h
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_26_GENERATED_BODY \
+	friend struct Z_Construct_UScriptStruct_FDataprepSetLODsReductionSettings_Statics; \
+	DATAPREPLIBRARIES_API static class UScriptStruct* StaticStruct();
+
+
+template<> DATAPREPLIBRARIES_API UScriptStruct* StaticStruct<struct FDataprepSetLODsReductionSettings>();
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_45_RPC_WRAPPERS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_45_RPC_WRAPPERS_NO_PURE_DECLS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_45_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesUDataprepSetLODsOperation(); \
+	friend struct Z_Construct_UClass_UDataprepSetLODsOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepSetLODsOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepSetLODsOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_45_INCLASS \
+private: \
+	static void StaticRegisterNativesUDataprepSetLODsOperation(); \
+	friend struct Z_Construct_UClass_UDataprepSetLODsOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepSetLODsOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepSetLODsOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_45_STANDARD_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UDataprepSetLODsOperation(const FObjectInitializer& ObjectInitializer); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UDataprepSetLODsOperation) \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepSetLODsOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepSetLODsOperation); \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepSetLODsOperation(UDataprepSetLODsOperation&&); \
+	NO_API UDataprepSetLODsOperation(const UDataprepSetLODsOperation&); \
+public:
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_45_ENHANCED_CONSTRUCTORS \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepSetLODsOperation(UDataprepSetLODsOperation&&); \
+	NO_API UDataprepSetLODsOperation(const UDataprepSetLODsOperation&); \
+public: \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepSetLODsOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepSetLODsOperation); \
+	DEFINE_DEFAULT_CONSTRUCTOR_CALL(UDataprepSetLODsOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_45_PRIVATE_PROPERTY_OFFSET
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_42_PROLOG
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_45_GENERATED_BODY_LEGACY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_45_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_45_RPC_WRAPPERS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_45_INCLASS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_45_STANDARD_CONSTRUCTORS \
+public: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_45_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_45_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_45_RPC_WRAPPERS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_45_INCLASS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_45_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+template<> DATAPREPLIBRARIES_API UClass* StaticClass<class UDataprepSetLODsOperation>();
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_78_RPC_WRAPPERS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_78_RPC_WRAPPERS_NO_PURE_DECLS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_78_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesUDataprepSetLODGroupOperation(); \
+	friend struct Z_Construct_UClass_UDataprepSetLODGroupOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepSetLODGroupOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepSetLODGroupOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_78_INCLASS \
+private: \
+	static void StaticRegisterNativesUDataprepSetLODGroupOperation(); \
+	friend struct Z_Construct_UClass_UDataprepSetLODGroupOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepSetLODGroupOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepSetLODGroupOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_78_STANDARD_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UDataprepSetLODGroupOperation(const FObjectInitializer& ObjectInitializer); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UDataprepSetLODGroupOperation) \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepSetLODGroupOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepSetLODGroupOperation); \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepSetLODGroupOperation(UDataprepSetLODGroupOperation&&); \
+	NO_API UDataprepSetLODGroupOperation(const UDataprepSetLODGroupOperation&); \
+public:
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_78_ENHANCED_CONSTRUCTORS \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepSetLODGroupOperation(UDataprepSetLODGroupOperation&&); \
+	NO_API UDataprepSetLODGroupOperation(const UDataprepSetLODGroupOperation&); \
+public: \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepSetLODGroupOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepSetLODGroupOperation); \
+	DEFINE_DEFAULT_CONSTRUCTOR_CALL(UDataprepSetLODGroupOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_78_PRIVATE_PROPERTY_OFFSET \
+	FORCEINLINE static uint32 __PPO__GroupName() { return STRUCT_OFFSET(UDataprepSetLODGroupOperation, GroupName); }
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_75_PROLOG
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_78_GENERATED_BODY_LEGACY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_78_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_78_RPC_WRAPPERS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_78_INCLASS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_78_STANDARD_CONSTRUCTORS \
+public: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_78_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_78_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_78_RPC_WRAPPERS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_78_INCLASS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_78_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+template<> DATAPREPLIBRARIES_API UClass* StaticClass<class UDataprepSetLODGroupOperation>();
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_105_RPC_WRAPPERS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_105_RPC_WRAPPERS_NO_PURE_DECLS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_105_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesUDataprepSetSimpleCollisionOperation(); \
+	friend struct Z_Construct_UClass_UDataprepSetSimpleCollisionOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepSetSimpleCollisionOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepSetSimpleCollisionOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_105_INCLASS \
+private: \
+	static void StaticRegisterNativesUDataprepSetSimpleCollisionOperation(); \
+	friend struct Z_Construct_UClass_UDataprepSetSimpleCollisionOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepSetSimpleCollisionOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepSetSimpleCollisionOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_105_STANDARD_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UDataprepSetSimpleCollisionOperation(const FObjectInitializer& ObjectInitializer); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UDataprepSetSimpleCollisionOperation) \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepSetSimpleCollisionOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepSetSimpleCollisionOperation); \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepSetSimpleCollisionOperation(UDataprepSetSimpleCollisionOperation&&); \
+	NO_API UDataprepSetSimpleCollisionOperation(const UDataprepSetSimpleCollisionOperation&); \
+public:
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_105_ENHANCED_CONSTRUCTORS \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepSetSimpleCollisionOperation(UDataprepSetSimpleCollisionOperation&&); \
+	NO_API UDataprepSetSimpleCollisionOperation(const UDataprepSetSimpleCollisionOperation&); \
+public: \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepSetSimpleCollisionOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepSetSimpleCollisionOperation); \
+	DEFINE_DEFAULT_CONSTRUCTOR_CALL(UDataprepSetSimpleCollisionOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_105_PRIVATE_PROPERTY_OFFSET
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_102_PROLOG
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_105_GENERATED_BODY_LEGACY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_105_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_105_RPC_WRAPPERS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_105_INCLASS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_105_STANDARD_CONSTRUCTORS \
+public: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_105_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_105_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_105_RPC_WRAPPERS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_105_INCLASS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_105_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+template<> DATAPREPLIBRARIES_API UClass* StaticClass<class UDataprepSetSimpleCollisionOperation>();
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_132_RPC_WRAPPERS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_132_RPC_WRAPPERS_NO_PURE_DECLS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_132_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesUDataprepSetConvexDecompositionCollisionOperation(); \
+	friend struct Z_Construct_UClass_UDataprepSetConvexDecompositionCollisionOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepSetConvexDecompositionCollisionOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepSetConvexDecompositionCollisionOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_132_INCLASS \
+private: \
+	static void StaticRegisterNativesUDataprepSetConvexDecompositionCollisionOperation(); \
+	friend struct Z_Construct_UClass_UDataprepSetConvexDecompositionCollisionOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepSetConvexDecompositionCollisionOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepSetConvexDecompositionCollisionOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_132_STANDARD_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UDataprepSetConvexDecompositionCollisionOperation(const FObjectInitializer& ObjectInitializer); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UDataprepSetConvexDecompositionCollisionOperation) \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepSetConvexDecompositionCollisionOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepSetConvexDecompositionCollisionOperation); \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepSetConvexDecompositionCollisionOperation(UDataprepSetConvexDecompositionCollisionOperation&&); \
+	NO_API UDataprepSetConvexDecompositionCollisionOperation(const UDataprepSetConvexDecompositionCollisionOperation&); \
+public:
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_132_ENHANCED_CONSTRUCTORS \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepSetConvexDecompositionCollisionOperation(UDataprepSetConvexDecompositionCollisionOperation&&); \
+	NO_API UDataprepSetConvexDecompositionCollisionOperation(const UDataprepSetConvexDecompositionCollisionOperation&); \
+public: \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepSetConvexDecompositionCollisionOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepSetConvexDecompositionCollisionOperation); \
+	DEFINE_DEFAULT_CONSTRUCTOR_CALL(UDataprepSetConvexDecompositionCollisionOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_132_PRIVATE_PROPERTY_OFFSET
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_129_PROLOG
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_132_GENERATED_BODY_LEGACY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_132_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_132_RPC_WRAPPERS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_132_INCLASS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_132_STANDARD_CONSTRUCTORS \
+public: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_132_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_132_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_132_RPC_WRAPPERS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_132_INCLASS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_132_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+template<> DATAPREPLIBRARIES_API UClass* StaticClass<class UDataprepSetConvexDecompositionCollisionOperation>();
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_169_RPC_WRAPPERS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_169_RPC_WRAPPERS_NO_PURE_DECLS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_169_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesUDataprepSetGenerateLightmapUVsOperation(); \
+	friend struct Z_Construct_UClass_UDataprepSetGenerateLightmapUVsOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepSetGenerateLightmapUVsOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepSetGenerateLightmapUVsOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_169_INCLASS \
+private: \
+	static void StaticRegisterNativesUDataprepSetGenerateLightmapUVsOperation(); \
+	friend struct Z_Construct_UClass_UDataprepSetGenerateLightmapUVsOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepSetGenerateLightmapUVsOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepSetGenerateLightmapUVsOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_169_STANDARD_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UDataprepSetGenerateLightmapUVsOperation(const FObjectInitializer& ObjectInitializer); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UDataprepSetGenerateLightmapUVsOperation) \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepSetGenerateLightmapUVsOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepSetGenerateLightmapUVsOperation); \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepSetGenerateLightmapUVsOperation(UDataprepSetGenerateLightmapUVsOperation&&); \
+	NO_API UDataprepSetGenerateLightmapUVsOperation(const UDataprepSetGenerateLightmapUVsOperation&); \
+public:
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_169_ENHANCED_CONSTRUCTORS \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepSetGenerateLightmapUVsOperation(UDataprepSetGenerateLightmapUVsOperation&&); \
+	NO_API UDataprepSetGenerateLightmapUVsOperation(const UDataprepSetGenerateLightmapUVsOperation&); \
+public: \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepSetGenerateLightmapUVsOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepSetGenerateLightmapUVsOperation); \
+	DEFINE_DEFAULT_CONSTRUCTOR_CALL(UDataprepSetGenerateLightmapUVsOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_169_PRIVATE_PROPERTY_OFFSET
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_166_PROLOG
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_169_GENERATED_BODY_LEGACY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_169_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_169_RPC_WRAPPERS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_169_INCLASS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_169_STANDARD_CONSTRUCTORS \
+public: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_169_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_169_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_169_RPC_WRAPPERS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_169_INCLASS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_169_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+template<> DATAPREPLIBRARIES_API UClass* StaticClass<class UDataprepSetGenerateLightmapUVsOperation>();
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_197_RPC_WRAPPERS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_197_RPC_WRAPPERS_NO_PURE_DECLS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_197_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesUDataprepSetMobilityOperation(); \
+	friend struct Z_Construct_UClass_UDataprepSetMobilityOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepSetMobilityOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepSetMobilityOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_197_INCLASS \
+private: \
+	static void StaticRegisterNativesUDataprepSetMobilityOperation(); \
+	friend struct Z_Construct_UClass_UDataprepSetMobilityOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepSetMobilityOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepSetMobilityOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_197_STANDARD_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UDataprepSetMobilityOperation(const FObjectInitializer& ObjectInitializer); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UDataprepSetMobilityOperation) \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepSetMobilityOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepSetMobilityOperation); \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepSetMobilityOperation(UDataprepSetMobilityOperation&&); \
+	NO_API UDataprepSetMobilityOperation(const UDataprepSetMobilityOperation&); \
+public:
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_197_ENHANCED_CONSTRUCTORS \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepSetMobilityOperation(UDataprepSetMobilityOperation&&); \
+	NO_API UDataprepSetMobilityOperation(const UDataprepSetMobilityOperation&); \
+public: \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepSetMobilityOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepSetMobilityOperation); \
+	DEFINE_DEFAULT_CONSTRUCTOR_CALL(UDataprepSetMobilityOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_197_PRIVATE_PROPERTY_OFFSET
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_194_PROLOG
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_197_GENERATED_BODY_LEGACY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_197_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_197_RPC_WRAPPERS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_197_INCLASS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_197_STANDARD_CONSTRUCTORS \
+public: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_197_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_197_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_197_RPC_WRAPPERS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_197_INCLASS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_197_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+template<> DATAPREPLIBRARIES_API UClass* StaticClass<class UDataprepSetMobilityOperation>();
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_224_RPC_WRAPPERS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_224_RPC_WRAPPERS_NO_PURE_DECLS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_224_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesUDataprepSetMaterialOperation(); \
+	friend struct Z_Construct_UClass_UDataprepSetMaterialOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepSetMaterialOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepSetMaterialOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_224_INCLASS \
+private: \
+	static void StaticRegisterNativesUDataprepSetMaterialOperation(); \
+	friend struct Z_Construct_UClass_UDataprepSetMaterialOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepSetMaterialOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepSetMaterialOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_224_STANDARD_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UDataprepSetMaterialOperation(const FObjectInitializer& ObjectInitializer); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UDataprepSetMaterialOperation) \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepSetMaterialOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepSetMaterialOperation); \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepSetMaterialOperation(UDataprepSetMaterialOperation&&); \
+	NO_API UDataprepSetMaterialOperation(const UDataprepSetMaterialOperation&); \
+public:
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_224_ENHANCED_CONSTRUCTORS \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepSetMaterialOperation(UDataprepSetMaterialOperation&&); \
+	NO_API UDataprepSetMaterialOperation(const UDataprepSetMaterialOperation&); \
+public: \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepSetMaterialOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepSetMaterialOperation); \
+	DEFINE_DEFAULT_CONSTRUCTOR_CALL(UDataprepSetMaterialOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_224_PRIVATE_PROPERTY_OFFSET
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_221_PROLOG
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_224_GENERATED_BODY_LEGACY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_224_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_224_RPC_WRAPPERS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_224_INCLASS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_224_STANDARD_CONSTRUCTORS \
+public: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_224_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_224_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_224_RPC_WRAPPERS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_224_INCLASS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_224_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+template<> DATAPREPLIBRARIES_API UClass* StaticClass<class UDataprepSetMaterialOperation>();
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_251_RPC_WRAPPERS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_251_RPC_WRAPPERS_NO_PURE_DECLS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_251_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesUDataprepSubstituteMaterialOperation(); \
+	friend struct Z_Construct_UClass_UDataprepSubstituteMaterialOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepSubstituteMaterialOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepSubstituteMaterialOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_251_INCLASS \
+private: \
+	static void StaticRegisterNativesUDataprepSubstituteMaterialOperation(); \
+	friend struct Z_Construct_UClass_UDataprepSubstituteMaterialOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepSubstituteMaterialOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepSubstituteMaterialOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_251_STANDARD_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UDataprepSubstituteMaterialOperation(const FObjectInitializer& ObjectInitializer); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UDataprepSubstituteMaterialOperation) \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepSubstituteMaterialOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepSubstituteMaterialOperation); \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepSubstituteMaterialOperation(UDataprepSubstituteMaterialOperation&&); \
+	NO_API UDataprepSubstituteMaterialOperation(const UDataprepSubstituteMaterialOperation&); \
+public:
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_251_ENHANCED_CONSTRUCTORS \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepSubstituteMaterialOperation(UDataprepSubstituteMaterialOperation&&); \
+	NO_API UDataprepSubstituteMaterialOperation(const UDataprepSubstituteMaterialOperation&); \
+public: \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepSubstituteMaterialOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepSubstituteMaterialOperation); \
+	DEFINE_DEFAULT_CONSTRUCTOR_CALL(UDataprepSubstituteMaterialOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_251_PRIVATE_PROPERTY_OFFSET
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_248_PROLOG
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_251_GENERATED_BODY_LEGACY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_251_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_251_RPC_WRAPPERS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_251_INCLASS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_251_STANDARD_CONSTRUCTORS \
+public: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_251_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_251_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_251_RPC_WRAPPERS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_251_INCLASS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_251_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+template<> DATAPREPLIBRARIES_API UClass* StaticClass<class UDataprepSubstituteMaterialOperation>();
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_288_RPC_WRAPPERS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_288_RPC_WRAPPERS_NO_PURE_DECLS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_288_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesUDataprepSubstituteMaterialByTableOperation(); \
+	friend struct Z_Construct_UClass_UDataprepSubstituteMaterialByTableOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepSubstituteMaterialByTableOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepSubstituteMaterialByTableOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_288_INCLASS \
+private: \
+	static void StaticRegisterNativesUDataprepSubstituteMaterialByTableOperation(); \
+	friend struct Z_Construct_UClass_UDataprepSubstituteMaterialByTableOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepSubstituteMaterialByTableOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepSubstituteMaterialByTableOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_288_STANDARD_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UDataprepSubstituteMaterialByTableOperation(const FObjectInitializer& ObjectInitializer); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UDataprepSubstituteMaterialByTableOperation) \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepSubstituteMaterialByTableOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepSubstituteMaterialByTableOperation); \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepSubstituteMaterialByTableOperation(UDataprepSubstituteMaterialByTableOperation&&); \
+	NO_API UDataprepSubstituteMaterialByTableOperation(const UDataprepSubstituteMaterialByTableOperation&); \
+public:
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_288_ENHANCED_CONSTRUCTORS \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepSubstituteMaterialByTableOperation(UDataprepSubstituteMaterialByTableOperation&&); \
+	NO_API UDataprepSubstituteMaterialByTableOperation(const UDataprepSubstituteMaterialByTableOperation&); \
+public: \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepSubstituteMaterialByTableOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepSubstituteMaterialByTableOperation); \
+	DEFINE_DEFAULT_CONSTRUCTOR_CALL(UDataprepSubstituteMaterialByTableOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_288_PRIVATE_PROPERTY_OFFSET
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_285_PROLOG
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_288_GENERATED_BODY_LEGACY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_288_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_288_RPC_WRAPPERS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_288_INCLASS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_288_STANDARD_CONSTRUCTORS \
+public: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_288_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_288_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_288_RPC_WRAPPERS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_288_INCLASS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_288_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+template<> DATAPREPLIBRARIES_API UClass* StaticClass<class UDataprepSubstituteMaterialByTableOperation>();
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_315_RPC_WRAPPERS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_315_RPC_WRAPPERS_NO_PURE_DECLS
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_315_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesUDataprepRemoveObjectsOperation(); \
+	friend struct Z_Construct_UClass_UDataprepRemoveObjectsOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepRemoveObjectsOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepRemoveObjectsOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_315_INCLASS \
+private: \
+	static void StaticRegisterNativesUDataprepRemoveObjectsOperation(); \
+	friend struct Z_Construct_UClass_UDataprepRemoveObjectsOperation_Statics; \
+public: \
+	DECLARE_CLASS(UDataprepRemoveObjectsOperation, UDataprepOperation, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/DataprepLibraries"), NO_API) \
+	DECLARE_SERIALIZER(UDataprepRemoveObjectsOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_315_STANDARD_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UDataprepRemoveObjectsOperation(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UDataprepRemoveObjectsOperation) \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepRemoveObjectsOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepRemoveObjectsOperation); \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepRemoveObjectsOperation(UDataprepRemoveObjectsOperation&&); \
+	NO_API UDataprepRemoveObjectsOperation(const UDataprepRemoveObjectsOperation&); \
+public:
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_315_ENHANCED_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UDataprepRemoveObjectsOperation(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()) : Super(ObjectInitializer) { }; \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UDataprepRemoveObjectsOperation(UDataprepRemoveObjectsOperation&&); \
+	NO_API UDataprepRemoveObjectsOperation(const UDataprepRemoveObjectsOperation&); \
+public: \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UDataprepRemoveObjectsOperation); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UDataprepRemoveObjectsOperation); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UDataprepRemoveObjectsOperation)
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_315_PRIVATE_PROPERTY_OFFSET
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_312_PROLOG
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_315_GENERATED_BODY_LEGACY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_315_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_315_RPC_WRAPPERS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_315_INCLASS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_315_STANDARD_CONSTRUCTORS \
+public: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+#define Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_315_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_315_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_315_RPC_WRAPPERS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_315_INCLASS_NO_PURE_DECLS \
+	Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h_315_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+template<> DATAPREPLIBRARIES_API UClass* StaticClass<class UDataprepRemoveObjectsOperation>();
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID Engine_Plugins_Experimental_DataPrepEditor_Source_DataPrepLibraries_Private_DataprepOperations_h
+
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

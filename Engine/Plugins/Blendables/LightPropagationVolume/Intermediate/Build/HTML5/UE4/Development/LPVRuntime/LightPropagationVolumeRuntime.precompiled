@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"LightPropagationVolumeRuntimeModule.cpp.bc",
+		"LightPropagationVolumeBlendable.gen.cpp.bc",
+		"LightPropagationVolumeRuntime.init.gen.cpp.bc"
+	]
+}

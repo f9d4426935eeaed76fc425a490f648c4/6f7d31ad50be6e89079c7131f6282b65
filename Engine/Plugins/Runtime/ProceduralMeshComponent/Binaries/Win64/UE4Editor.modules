@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"ProceduralMeshComponent": "UE4Editor-ProceduralMeshComponent.dll",
+		"ProceduralMeshComponentEditor": "UE4Editor-ProceduralMeshComponentEditor.dll"
+	}
+}

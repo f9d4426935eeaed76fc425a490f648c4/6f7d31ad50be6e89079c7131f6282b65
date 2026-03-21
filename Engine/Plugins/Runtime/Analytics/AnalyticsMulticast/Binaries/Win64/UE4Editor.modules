@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"AnalyticsMulticast": "UE4Editor-AnalyticsMulticast.dll",
+		"AnalyticsMulticastEditor": "UE4Editor-AnalyticsMulticastEditor.dll"
+	}
+}

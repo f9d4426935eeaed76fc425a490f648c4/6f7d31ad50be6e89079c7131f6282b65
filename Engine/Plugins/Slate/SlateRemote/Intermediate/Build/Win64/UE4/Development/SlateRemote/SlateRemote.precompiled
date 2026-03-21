@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\..\\..\\..\\..\\..\\..\\Intermediate\\Build\\Win64\\UE4\\Development\\Slate\\SharedPCH.Slate.h.obj",
+		"Module.SlateRemote.cpp.obj",
+		"Module.SlateRemote.gen.cpp.obj"
+	]
+}

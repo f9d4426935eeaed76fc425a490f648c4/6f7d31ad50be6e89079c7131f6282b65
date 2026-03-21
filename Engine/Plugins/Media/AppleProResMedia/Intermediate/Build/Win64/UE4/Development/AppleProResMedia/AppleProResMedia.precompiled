@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\..\\..\\..\\..\\..\\..\\Intermediate\\Build\\Win64\\UE4\\Development\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.AppleProResMedia.cpp.obj",
+		"Module.AppleProResMedia.gen.cpp.obj"
+	]
+}

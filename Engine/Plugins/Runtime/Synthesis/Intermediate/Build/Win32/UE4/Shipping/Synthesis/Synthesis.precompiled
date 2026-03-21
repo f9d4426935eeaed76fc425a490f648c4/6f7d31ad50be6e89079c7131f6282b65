@@ -1,0 +1,10 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\..\\..\\..\\..\\..\\..\\Intermediate\\Build\\Win32\\UE4\\Shipping\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.Synthesis.cpp.obj",
+		"Module.Synthesis.gen.1_of_4.cpp.obj",
+		"Module.Synthesis.gen.2_of_4.cpp.obj",
+		"Module.Synthesis.gen.3_of_4.cpp.obj",
+		"Module.Synthesis.gen.4_of_4.cpp.obj"
+	]
+}

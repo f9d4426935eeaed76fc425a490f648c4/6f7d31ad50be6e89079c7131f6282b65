@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\..\\..\\..\\..\\..\\..\\Intermediate\\Build\\Win64\\UE4\\Shipping\\CoreUObject\\SharedPCH.CoreUObject.h.obj",
+		"Module.TcpMessaging.cpp.obj",
+		"Module.TcpMessaging.gen.cpp.obj"
+	]
+}

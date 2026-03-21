@@ -1,0 +1,118 @@
+// Copyright 1998-2019 Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/ObjectMacros.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+#ifdef MEDIAFRAMEWORKUTILITIESEDITOR_MediaFrameworkWorldSettingsAssetUserData_generated_h
+#error "MediaFrameworkWorldSettingsAssetUserData.generated.h already included, missing '#pragma once' in MediaFrameworkWorldSettingsAssetUserData.h"
+#endif
+#define MEDIAFRAMEWORKUTILITIESEDITOR_MediaFrameworkWorldSettingsAssetUserData_generated_h
+
+#define Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_74_GENERATED_BODY \
+	friend struct Z_Construct_UScriptStruct_FMediaFrameworkCaptureRenderTargetCameraOutputInfo_Statics; \
+	MEDIAFRAMEWORKUTILITIESEDITOR_API static class UScriptStruct* StaticStruct();
+
+
+template<> MEDIAFRAMEWORKUTILITIESEDITOR_API UScriptStruct* StaticStruct<struct FMediaFrameworkCaptureRenderTargetCameraOutputInfo>();
+
+#define Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_44_GENERATED_BODY \
+	friend struct Z_Construct_UScriptStruct_FMediaFrameworkCaptureCameraViewportCameraOutputInfo_Statics; \
+	MEDIAFRAMEWORKUTILITIESEDITOR_API static class UScriptStruct* StaticStruct(); \
+	FORCEINLINE static uint32 __PPO__LockedCameraActors_DEPRECATED() { return STRUCT_OFFSET(FMediaFrameworkCaptureCameraViewportCameraOutputInfo, LockedCameraActors_DEPRECATED); }
+
+
+template<> MEDIAFRAMEWORKUTILITIESEDITOR_API UScriptStruct* StaticStruct<struct FMediaFrameworkCaptureCameraViewportCameraOutputInfo>();
+
+#define Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_24_GENERATED_BODY \
+	friend struct Z_Construct_UScriptStruct_FMediaFrameworkCaptureCurrentViewportOutputInfo_Statics; \
+	MEDIAFRAMEWORKUTILITIESEDITOR_API static class UScriptStruct* StaticStruct();
+
+
+template<> MEDIAFRAMEWORKUTILITIESEDITOR_API UScriptStruct* StaticStruct<struct FMediaFrameworkCaptureCurrentViewportOutputInfo>();
+
+#define Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_RPC_WRAPPERS
+#define Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_RPC_WRAPPERS_NO_PURE_DECLS
+#define Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_ARCHIVESERIALIZER \
+	DECLARE_FSTRUCTUREDARCHIVE_SERIALIZER(UMediaFrameworkWorldSettingsAssetUserData, MEDIAFRAMEWORKUTILITIESEDITOR_API)
+
+
+#define Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesUMediaFrameworkWorldSettingsAssetUserData(); \
+	friend struct Z_Construct_UClass_UMediaFrameworkWorldSettingsAssetUserData_Statics; \
+public: \
+	DECLARE_CLASS(UMediaFrameworkWorldSettingsAssetUserData, UAssetUserData, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/MediaFrameworkUtilitiesEditor"), MEDIAFRAMEWORKUTILITIESEDITOR_API) \
+	DECLARE_SERIALIZER(UMediaFrameworkWorldSettingsAssetUserData) \
+	Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_ARCHIVESERIALIZER
+
+
+#define Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_INCLASS \
+private: \
+	static void StaticRegisterNativesUMediaFrameworkWorldSettingsAssetUserData(); \
+	friend struct Z_Construct_UClass_UMediaFrameworkWorldSettingsAssetUserData_Statics; \
+public: \
+	DECLARE_CLASS(UMediaFrameworkWorldSettingsAssetUserData, UAssetUserData, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/MediaFrameworkUtilitiesEditor"), MEDIAFRAMEWORKUTILITIESEDITOR_API) \
+	DECLARE_SERIALIZER(UMediaFrameworkWorldSettingsAssetUserData) \
+	Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_ARCHIVESERIALIZER
+
+
+#define Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_STANDARD_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	MEDIAFRAMEWORKUTILITIESEDITOR_API UMediaFrameworkWorldSettingsAssetUserData(const FObjectInitializer& ObjectInitializer); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UMediaFrameworkWorldSettingsAssetUserData) \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(MEDIAFRAMEWORKUTILITIESEDITOR_API, UMediaFrameworkWorldSettingsAssetUserData); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UMediaFrameworkWorldSettingsAssetUserData); \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	MEDIAFRAMEWORKUTILITIESEDITOR_API UMediaFrameworkWorldSettingsAssetUserData(UMediaFrameworkWorldSettingsAssetUserData&&); \
+	MEDIAFRAMEWORKUTILITIESEDITOR_API UMediaFrameworkWorldSettingsAssetUserData(const UMediaFrameworkWorldSettingsAssetUserData&); \
+public:
+
+
+#define Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_ENHANCED_CONSTRUCTORS \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	MEDIAFRAMEWORKUTILITIESEDITOR_API UMediaFrameworkWorldSettingsAssetUserData(UMediaFrameworkWorldSettingsAssetUserData&&); \
+	MEDIAFRAMEWORKUTILITIESEDITOR_API UMediaFrameworkWorldSettingsAssetUserData(const UMediaFrameworkWorldSettingsAssetUserData&); \
+public: \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(MEDIAFRAMEWORKUTILITIESEDITOR_API, UMediaFrameworkWorldSettingsAssetUserData); \
+DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UMediaFrameworkWorldSettingsAssetUserData); \
+	DEFINE_DEFAULT_CONSTRUCTOR_CALL(UMediaFrameworkWorldSettingsAssetUserData)
+
+
+#define Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_PRIVATE_PROPERTY_OFFSET
+#define Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_92_PROLOG
+#define Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_GENERATED_BODY_LEGACY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_RPC_WRAPPERS \
+	Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_INCLASS \
+	Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_STANDARD_CONSTRUCTORS \
+public: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+#define Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_PRIVATE_PROPERTY_OFFSET \
+	Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_RPC_WRAPPERS_NO_PURE_DECLS \
+	Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_INCLASS_NO_PURE_DECLS \
+	Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h_95_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+template<> MEDIAFRAMEWORKUTILITIESEDITOR_API UClass* StaticClass<class UMediaFrameworkWorldSettingsAssetUserData>();
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID Engine_Plugins_Media_MediaFrameworkUtilities_Source_MediaFrameworkUtilitiesEditor_Private_MediaFrameworkWorldSettingsAssetUserData_h
+
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

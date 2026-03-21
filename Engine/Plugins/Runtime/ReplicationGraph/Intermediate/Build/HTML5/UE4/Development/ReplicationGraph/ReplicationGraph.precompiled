@@ -1,0 +1,6 @@
+{
+	"OutputFiles": [
+		"Module.ReplicationGraph.cpp.bc",
+		"Module.ReplicationGraph.gen.cpp.bc"
+	]
+}

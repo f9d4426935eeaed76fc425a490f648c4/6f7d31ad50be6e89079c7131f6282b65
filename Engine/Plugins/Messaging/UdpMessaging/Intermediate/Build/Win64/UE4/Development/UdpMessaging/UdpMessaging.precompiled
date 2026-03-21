@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\..\\..\\..\\..\\..\\..\\Intermediate\\Build\\Win64\\UE4\\Development\\CoreUObject\\SharedPCH.CoreUObject.h.obj",
+		"Module.UdpMessaging.cpp.obj",
+		"Module.UdpMessaging.gen.cpp.obj"
+	]
+}

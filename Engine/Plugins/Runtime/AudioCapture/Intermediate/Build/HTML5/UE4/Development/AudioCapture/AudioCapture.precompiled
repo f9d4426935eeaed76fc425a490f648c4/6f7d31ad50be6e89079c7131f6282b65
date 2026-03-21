@@ -1,0 +1,6 @@
+{
+	"OutputFiles": [
+		"Module.AudioCapture.cpp.bc",
+		"Module.AudioCapture.gen.cpp.bc"
+	]
+}

@@ -1,0 +1,10 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"HoloLensAR": "UE4Editor-HoloLensAR.dll",
+		"HoloLensDeviceDetector": "UE4Editor-HoloLensDeviceDetector.dll",
+		"HoloLensPlatformEditor": "UE4Editor-HoloLensPlatformEditor.dll",
+		"HoloLensTargetPlatform": "UE4Editor-HoloLensTargetPlatform.dll"
+	}
+}

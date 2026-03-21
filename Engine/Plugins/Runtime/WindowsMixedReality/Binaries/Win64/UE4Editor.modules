@@ -1,0 +1,12 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"WindowsMixedRealityEyeTracker": "UE4Editor-WindowsMixedRealityEyeTracker.dll",
+		"WindowsMixedRealityHandTracking": "UE4Editor-WindowsMixedRealityHandTracking.dll",
+		"WindowsMixedRealityHMD": "UE4Editor-WindowsMixedRealityHMD.dll",
+		"WindowsMixedRealityPlatformEditor": "UE4Editor-WindowsMixedRealityPlatformEditor.dll",
+		"WindowsMixedRealityRuntimeSettings": "UE4Editor-WindowsMixedRealityRuntimeSettings.dll",
+		"WindowsMixedRealitySpatialInput": "UE4Editor-WindowsMixedRealitySpatialInput.dll"
+	}
+}

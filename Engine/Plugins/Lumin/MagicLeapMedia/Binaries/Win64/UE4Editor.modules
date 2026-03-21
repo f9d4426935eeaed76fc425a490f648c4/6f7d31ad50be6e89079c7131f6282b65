@@ -1,0 +1,10 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"MagicLeapCameraPreviewFactory": "UE4Editor-MagicLeapCameraPreviewFactory.dll",
+		"MagicLeapMediaCodecFactory": "UE4Editor-MagicLeapMediaCodecFactory.dll",
+		"MagicLeapMediaEditor": "UE4Editor-MagicLeapMediaEditor.dll",
+		"MagicLeapMediaFactory": "UE4Editor-MagicLeapMediaFactory.dll"
+	}
+}

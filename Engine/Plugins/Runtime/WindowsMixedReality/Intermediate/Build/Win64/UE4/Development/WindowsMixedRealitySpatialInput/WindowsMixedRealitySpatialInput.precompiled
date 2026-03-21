@@ -1,0 +1,12 @@
+{
+	"OutputFiles": [
+		"PCH.WindowsMixedRealitySpatialInput.h.obj",
+		"WindowsMixedRealitySpatialInput.cpp.obj",
+		"WindowsMixedRealitySpatialInputConstants.cpp.obj",
+		"WindowsMixedRealitySpatialInputFunctionLibrary.cpp.obj",
+		"WindowsMixedRealitySpatialInputPlugin.cpp.obj",
+		"WindowsMixedRealitySpatialInput.init.gen.cpp.obj",
+		"WindowsMixedRealitySpatialInputFunctionLibrary.gen.cpp.obj",
+		"WindowsMixedRealitySpatialInputTypes.gen.cpp.obj"
+	]
+}

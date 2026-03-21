@@ -1,0 +1,9 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"WmfMedia": "UE4Editor-WmfMedia.dll",
+		"WmfMediaEditor": "UE4Editor-WmfMediaEditor.dll",
+		"WmfMediaFactory": "UE4Editor-WmfMediaFactory.dll"
+	}
+}

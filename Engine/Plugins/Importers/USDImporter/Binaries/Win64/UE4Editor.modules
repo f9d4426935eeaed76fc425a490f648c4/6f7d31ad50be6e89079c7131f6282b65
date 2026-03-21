@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"UnrealUSDWrapper": "UE4Editor-UnrealUSDWrapper.dll",
+		"USDImporter": "UE4Editor-USDImporter.dll"
+	}
+}

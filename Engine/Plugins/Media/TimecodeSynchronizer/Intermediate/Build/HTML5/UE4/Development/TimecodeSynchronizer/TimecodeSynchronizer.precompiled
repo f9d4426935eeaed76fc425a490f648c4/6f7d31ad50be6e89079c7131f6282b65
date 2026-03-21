@@ -1,0 +1,6 @@
+{
+	"OutputFiles": [
+		"Module.TimecodeSynchronizer.cpp.bc",
+		"Module.TimecodeSynchronizer.gen.cpp.bc"
+	]
+}

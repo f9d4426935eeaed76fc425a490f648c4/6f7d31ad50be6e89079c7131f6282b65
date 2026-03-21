@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"OculusAudio": "UE4Editor-OculusAudio.dll",
+		"OculusAudioEditor": "UE4Editor-OculusAudioEditor.dll"
+	}
+}

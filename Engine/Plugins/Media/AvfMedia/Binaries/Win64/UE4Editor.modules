@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"AvfMediaEditor": "UE4Editor-AvfMediaEditor.dll",
+		"AvfMediaFactory": "UE4Editor-AvfMediaFactory.dll"
+	}
+}

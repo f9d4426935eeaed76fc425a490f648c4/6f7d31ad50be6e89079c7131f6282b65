@@ -1,0 +1,8 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\..\\..\\..\\..\\..\\..\\Intermediate\\Build\\Win64\\UE4\\Development\\Engine\\SharedPCH.Engine.h.obj",
+		"OpenXRInput.cpp.obj",
+		"OpenXRInput.init.gen.cpp.obj",
+		"XRInputSettings.gen.cpp.obj"
+	]
+}

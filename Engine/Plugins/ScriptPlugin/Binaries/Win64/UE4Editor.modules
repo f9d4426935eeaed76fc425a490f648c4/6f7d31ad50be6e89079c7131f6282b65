@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"ScriptEditorPlugin": "UE4Editor-ScriptEditorPlugin.dll",
+		"ScriptPlugin": "UE4Editor-ScriptPlugin.dll"
+	}
+}

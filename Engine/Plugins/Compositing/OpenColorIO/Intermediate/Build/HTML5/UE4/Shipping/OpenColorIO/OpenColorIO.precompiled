@@ -1,0 +1,6 @@
+{
+	"OutputFiles": [
+		"Module.OpenColorIO.cpp.bc",
+		"Module.OpenColorIO.gen.cpp.bc"
+	]
+}

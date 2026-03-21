@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"AnimationSharing": "UE4Editor-AnimationSharing.dll",
+		"AnimationSharingEd": "UE4Editor-AnimationSharingEd.dll"
+	}
+}

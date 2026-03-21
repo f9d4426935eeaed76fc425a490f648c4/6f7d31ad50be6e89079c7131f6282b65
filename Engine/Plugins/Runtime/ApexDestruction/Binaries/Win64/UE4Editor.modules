@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"ApexDestruction": "UE4Editor-ApexDestruction.dll",
+		"ApexDestructionEditor": "UE4Editor-ApexDestructionEditor.dll"
+	}
+}

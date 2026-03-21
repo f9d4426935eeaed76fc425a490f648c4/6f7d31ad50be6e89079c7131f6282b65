@@ -1,0 +1,6 @@
+{
+	"OutputFiles": [
+		"Module.GeometryCache.cpp.bc",
+		"Module.GeometryCache.gen.cpp.bc"
+	]
+}

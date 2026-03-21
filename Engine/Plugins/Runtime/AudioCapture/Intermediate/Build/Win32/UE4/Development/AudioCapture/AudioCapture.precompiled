@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\..\\..\\..\\..\\..\\..\\Intermediate\\Build\\Win32\\UE4\\Development\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.AudioCapture.cpp.obj",
+		"Module.AudioCapture.gen.cpp.obj"
+	]
+}

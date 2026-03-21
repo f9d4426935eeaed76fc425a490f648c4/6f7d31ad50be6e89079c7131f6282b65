@@ -1,0 +1,12 @@
+{
+	"OutputFiles": [
+		"Module.Niagara.1_of_4.cpp.bc",
+		"Module.Niagara.2_of_4.cpp.bc",
+		"Module.Niagara.3_of_4.cpp.bc",
+		"Module.Niagara.4_of_4.cpp.bc",
+		"Module.Niagara.gen.1_of_4.cpp.bc",
+		"Module.Niagara.gen.2_of_4.cpp.bc",
+		"Module.Niagara.gen.3_of_4.cpp.bc",
+		"Module.Niagara.gen.4_of_4.cpp.bc"
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"MagicLeap": "UE4Editor-MagicLeap.dll",
+		"MagicLeapAR": "UE4Editor-MagicLeapAR.dll",
+		"MagicLeapAudio": "UE4Editor-MagicLeapAudio.dll",
+		"MagicLeapController": "UE4Editor-MagicLeapController.dll",
+		"MagicLeapEyeTracker": "UE4Editor-MagicLeapEyeTracker.dll",
+		"MagicLeapHandTracking": "UE4Editor-MagicLeapHandTracking.dll",
+		"MagicLeapHelperOpenGL": "UE4Editor-MagicLeapHelperOpenGL.dll",
+		"MagicLeapHelperVulkan": "UE4Editor-MagicLeapHelperVulkan.dll",
+		"MagicLeapIdentity": "UE4Editor-MagicLeapIdentity.dll",
+		"MagicLeapSecureStorage": "UE4Editor-MagicLeapSecureStorage.dll"
+	}
+}

@@ -1,0 +1,10 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"TakeRecorder": "UE4Editor-TakeRecorder.dll",
+		"TakeRecorderSources": "UE4Editor-TakeRecorderSources.dll",
+		"TakesCore": "UE4Editor-TakesCore.dll",
+		"TakeTrackRecorders": "UE4Editor-TakeTrackRecorders.dll"
+	}
+}

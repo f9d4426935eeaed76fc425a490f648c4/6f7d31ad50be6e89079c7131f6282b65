@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"ResonanceAudio": "UE4Editor-ResonanceAudio.dll",
+		"ResonanceAudioEditor": "UE4Editor-ResonanceAudioEditor.dll"
+	}
+}

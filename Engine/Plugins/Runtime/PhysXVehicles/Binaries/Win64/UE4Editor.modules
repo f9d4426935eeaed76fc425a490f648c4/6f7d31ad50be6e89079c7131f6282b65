@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"PhysXVehicles": "UE4Editor-PhysXVehicles.dll",
+		"PhysXVehiclesEditor": "UE4Editor-PhysXVehiclesEditor.dll"
+	}
+}

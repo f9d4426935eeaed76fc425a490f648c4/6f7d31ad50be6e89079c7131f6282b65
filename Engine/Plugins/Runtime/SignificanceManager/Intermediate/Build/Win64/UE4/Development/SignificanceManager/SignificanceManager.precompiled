@@ -1,0 +1,8 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\..\\..\\..\\..\\..\\..\\Intermediate\\Build\\Win64\\UE4\\Development\\Engine\\SharedPCH.Engine.h.obj",
+		"SignificanceManager.cpp.obj",
+		"SignificanceManager.gen.cpp.obj",
+		"SignificanceManager.init.gen.cpp.obj"
+	]
+}

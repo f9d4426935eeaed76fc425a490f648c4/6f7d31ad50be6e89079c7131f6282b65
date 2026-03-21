@@ -1,0 +1,9 @@
+{
+	"OutputFiles": [
+		"SQLiteCore.cpp.bc",
+		"SQLiteDatabase.cpp.bc",
+		"SQLiteEmbeddedPlatform.cpp.bc",
+		"SQLitePreparedStatement.cpp.bc",
+		"SQLiteEmbedded.c.bc"
+	]
+}

@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"PythonScriptPlugin": "UE4Editor-PythonScriptPlugin.dll",
+		"PythonScriptPluginPreload": "UE4Editor-PythonScriptPluginPreload.dll"
+	}
+}

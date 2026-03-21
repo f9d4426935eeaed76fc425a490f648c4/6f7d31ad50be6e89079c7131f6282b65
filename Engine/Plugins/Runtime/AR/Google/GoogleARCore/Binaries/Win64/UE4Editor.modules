@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"GoogleARCoreBase": "UE4Editor-GoogleARCoreBase.dll",
+		"GoogleARCoreRendering": "UE4Editor-GoogleARCoreRendering.dll"
+	}
+}

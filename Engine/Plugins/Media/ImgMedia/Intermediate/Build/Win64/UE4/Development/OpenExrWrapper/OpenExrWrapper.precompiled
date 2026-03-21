@@ -1,0 +1,6 @@
+{
+	"OutputFiles": [
+		"PCH.OpenExrWrapper.h.obj",
+		"OpenExrWrapper.cpp.obj"
+	]
+}

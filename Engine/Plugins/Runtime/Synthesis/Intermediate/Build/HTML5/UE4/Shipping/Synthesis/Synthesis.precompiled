@@ -1,0 +1,9 @@
+{
+	"OutputFiles": [
+		"Module.Synthesis.cpp.bc",
+		"Module.Synthesis.gen.1_of_4.cpp.bc",
+		"Module.Synthesis.gen.2_of_4.cpp.bc",
+		"Module.Synthesis.gen.3_of_4.cpp.bc",
+		"Module.Synthesis.gen.4_of_4.cpp.bc"
+	]
+}

@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"ActorLayerUtilities": "UE4Editor-ActorLayerUtilities.dll",
+		"ActorLayerUtilitiesEditor": "UE4Editor-ActorLayerUtilitiesEditor.dll"
+	}
+}

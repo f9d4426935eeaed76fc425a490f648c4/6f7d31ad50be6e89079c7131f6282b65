@@ -1,0 +1,11 @@
+{
+	"OutputFiles": [
+		"PCH.WindowsMixedRealityHMD.h.obj",
+		"WindowsMixedRealityFunctionLibrary.cpp.obj",
+		"WindowsMixedRealityHMD.cpp.obj",
+		"WindowsMixedRealityStatics.cpp.obj",
+		"WindowsMixedRealityStereoLayers.cpp.obj",
+		"WindowsMixedRealityFunctionLibrary.gen.cpp.obj",
+		"WindowsMixedRealityHMD.init.gen.cpp.obj"
+	]
+}

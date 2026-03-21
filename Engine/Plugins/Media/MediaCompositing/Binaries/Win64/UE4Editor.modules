@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"MediaCompositing": "UE4Editor-MediaCompositing.dll",
+		"MediaCompositingEditor": "UE4Editor-MediaCompositingEditor.dll"
+	}
+}

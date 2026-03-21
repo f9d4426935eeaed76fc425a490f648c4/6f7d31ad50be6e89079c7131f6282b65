@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\..\\..\\..\\..\\..\\..\\Intermediate\\Build\\Win64\\UE4\\Development\\Engine\\SharedPCH.Engine.h.obj",
+		"Module.OnlineSubsystemUtils.cpp.obj",
+		"Module.OnlineSubsystemUtils.gen.cpp.obj"
+	]
+}

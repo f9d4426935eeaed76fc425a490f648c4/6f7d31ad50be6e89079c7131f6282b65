@@ -1,0 +1,6 @@
+{
+	"OutputFiles": [
+		"Module.NiagaraCore.cpp.bc",
+		"Module.NiagaraCore.gen.cpp.bc"
+	]
+}
