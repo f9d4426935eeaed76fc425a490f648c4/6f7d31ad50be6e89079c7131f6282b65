@@ -1,0 +1,10 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"LinuxClientTargetPlatform": "UnrealFrontend-LinuxClientTargetPlatform.dll",
+		"LinuxNoEditorTargetPlatform": "UnrealFrontend-LinuxNoEditorTargetPlatform.dll",
+		"LinuxServerTargetPlatform": "UnrealFrontend-LinuxServerTargetPlatform.dll",
+		"LinuxTargetPlatform": "UnrealFrontend-LinuxTargetPlatform.dll"
+	}
+}

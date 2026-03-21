@@ -1,0 +1,10 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"AndroidDeviceDetection": "UE4Editor-AndroidDeviceDetection.dll",
+		"AndroidPlatformEditor": "UE4Editor-AndroidPlatformEditor.dll",
+		"AndroidRuntimeSettings": "UE4Editor-AndroidRuntimeSettings.dll",
+		"AndroidTargetPlatform": "UE4Editor-AndroidTargetPlatform.dll"
+	}
+}

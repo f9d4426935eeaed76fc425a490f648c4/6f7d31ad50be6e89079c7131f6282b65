@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"HTML5PlatformEditor": "UE4Editor-HTML5PlatformEditor.dll",
+		"HTML5TargetPlatform": "UE4Editor-HTML5TargetPlatform.dll"
+	}
+}

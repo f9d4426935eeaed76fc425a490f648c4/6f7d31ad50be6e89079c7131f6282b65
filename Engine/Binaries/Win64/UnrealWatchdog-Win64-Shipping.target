@@ -1,0 +1,43 @@
+{
+	"TargetName": "UnrealWatchdog",
+	"Platform": "Win64",
+	"Configuration": "Shipping",
+	"TargetType": "Program",
+	"Architecture": "",
+	"Launch": "$(EngineDir)/Binaries/Win64/UnrealWatchdog.exe",
+	"Version": 
+	{
+		"MajorVersion": 4,
+		"MinorVersion": 23,
+		"PatchVersion": 1,
+		"Changelist": 9631420,
+		"CompatibleChangelist": 8386587,
+		"IsLicenseeVersion": 0,
+		"IsPromotedBuild": 1,
+		"BranchName": "++UE4+Release-4.23",
+		"BuildId": "8386587",
+		"BuildVersion": ""
+	},
+	"BuildProducts": [
+		{
+			"Path": "$(EngineDir)/Binaries/Win64/UnrealWatchdog.exe",
+			"Type": "Executable"
+		},
+		{
+			"Path": "$(EngineDir)/Binaries/Win64/UnrealWatchdog.pdb",
+			"Type": "SymbolFile"
+		}
+	],
+	"RuntimeDependencies": [
+		{
+			"Path": "$(EngineDir)/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
+			"Type": "NonUFS"
+		}
+	],
+	"AdditionalProperties": [
+		{
+			"Name": "SDK",
+			"Value": "Not Applicable"
+		}
+	]
+}

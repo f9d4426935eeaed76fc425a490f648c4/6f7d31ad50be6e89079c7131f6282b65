@@ -1,0 +1,10 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"LinuxClientTargetPlatform": "UE4Editor-LinuxClientTargetPlatform.dll",
+		"LinuxNoEditorTargetPlatform": "UE4Editor-LinuxNoEditorTargetPlatform.dll",
+		"LinuxServerTargetPlatform": "UE4Editor-LinuxServerTargetPlatform.dll",
+		"LinuxTargetPlatform": "UE4Editor-LinuxTargetPlatform.dll"
+	}
+}

@@ -1,0 +1,95 @@
+{
+	"TargetName": "UnrealHeaderTool",
+	"Platform": "Mac",
+	"Configuration": "Development",
+	"TargetType": "Program",
+	"Architecture": "",
+	"Launch": "$(EngineDir)/Binaries/Mac/UnrealHeaderTool",
+	"Version": 
+	{
+		"MajorVersion": 4,
+		"MinorVersion": 23,
+		"PatchVersion": 1,
+		"Changelist": 9631420,
+		"CompatibleChangelist": 8386587,
+		"IsLicenseeVersion": 0,
+		"IsPromotedBuild": 1,
+		"BranchName": "++UE4+Release-4.23",
+		"BuildId": "8386587",
+		"BuildVersion": ""
+	},
+	"BuildProducts": [
+		{
+			"Path": "$(EngineDir)/Binaries/Mac/UnrealHeaderTool",
+			"Type": "Executable"
+		},
+		{
+			"Path": "$(EngineDir)/Binaries/Mac/UnrealHeaderTool.dSYM",
+			"Type": "SymbolFile"
+		},
+		{
+			"Path": "$(EngineDir)/Binaries/Mac/UnrealHeaderTool-BuildSettings.dylib",
+			"Type": "DynamicLibrary"
+		},
+		{
+			"Path": "$(EngineDir)/Binaries/Mac/UnrealHeaderTool-BuildSettings.dSYM",
+			"Type": "SymbolFile"
+		},
+		{
+			"Path": "$(EngineDir)/Binaries/Mac/UnrealHeaderTool-TraceLog.dylib",
+			"Type": "DynamicLibrary"
+		},
+		{
+			"Path": "$(EngineDir)/Binaries/Mac/UnrealHeaderTool-TraceLog.dSYM",
+			"Type": "SymbolFile"
+		},
+		{
+			"Path": "$(EngineDir)/Binaries/Mac/UnrealHeaderTool-Core.dylib",
+			"Type": "DynamicLibrary"
+		},
+		{
+			"Path": "$(EngineDir)/Binaries/Mac/UnrealHeaderTool-Core.dSYM",
+			"Type": "SymbolFile"
+		},
+		{
+			"Path": "$(EngineDir)/Binaries/Mac/UnrealHeaderTool-Json.dylib",
+			"Type": "DynamicLibrary"
+		},
+		{
+			"Path": "$(EngineDir)/Binaries/Mac/UnrealHeaderTool-Json.dSYM",
+			"Type": "SymbolFile"
+		},
+		{
+			"Path": "$(EngineDir)/Binaries/Mac/UnrealHeaderTool-Projects.dylib",
+			"Type": "DynamicLibrary"
+		},
+		{
+			"Path": "$(EngineDir)/Binaries/Mac/UnrealHeaderTool-Projects.dSYM",
+			"Type": "SymbolFile"
+		},
+		{
+			"Path": "$(EngineDir)/Binaries/Mac/UnrealHeaderTool-CoreUObject.dylib",
+			"Type": "DynamicLibrary"
+		},
+		{
+			"Path": "$(EngineDir)/Binaries/Mac/UnrealHeaderTool-CoreUObject.dSYM",
+			"Type": "SymbolFile"
+		},
+		{
+			"Path": "$(EngineDir)/Binaries/Mac/UnrealHeaderTool.version",
+			"Type": "RequiredResource"
+		},
+		{
+			"Path": "$(EngineDir)/Binaries/Mac/UnrealHeaderTool.modules",
+			"Type": "RequiredResource"
+		}
+	],
+	"RuntimeDependencies": [
+	],
+	"AdditionalProperties": [
+		{
+			"Name": "SDK",
+			"Value": "Not Applicable"
+		}
+	]
+}

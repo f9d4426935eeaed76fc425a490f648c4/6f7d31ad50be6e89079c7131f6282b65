@@ -1,0 +1,8 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"IOSTargetPlatform": "UnrealFrontend-IOSTargetPlatform.dll",
+		"TVOSTargetPlatform": "UnrealFrontend-TVOSTargetPlatform.dll"
+	}
+}

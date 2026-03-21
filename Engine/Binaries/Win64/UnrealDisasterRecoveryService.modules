@@ -1,0 +1,19 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"ApplicationCore": "UnrealDisasterRecoveryService-ApplicationCore.dll",
+		"BuildSettings": "UnrealDisasterRecoveryService-BuildSettings.dll",
+		"Cbor": "UnrealDisasterRecoveryService-Cbor.dll",
+		"Core": "UnrealDisasterRecoveryService-Core.dll",
+		"CoreUObject": "UnrealDisasterRecoveryService-CoreUObject.dll",
+		"Json": "UnrealDisasterRecoveryService-Json.dll",
+		"Messaging": "UnrealDisasterRecoveryService-Messaging.dll",
+		"Networking": "UnrealDisasterRecoveryService-Networking.dll",
+		"Projects": "UnrealDisasterRecoveryService-Projects.dll",
+		"SandboxFile": "UnrealDisasterRecoveryService-SandboxFile.dll",
+		"Serialization": "UnrealDisasterRecoveryService-Serialization.dll",
+		"Sockets": "UnrealDisasterRecoveryService-Sockets.dll",
+		"TraceLog": "UnrealDisasterRecoveryService-TraceLog.dll"
+	}
+}

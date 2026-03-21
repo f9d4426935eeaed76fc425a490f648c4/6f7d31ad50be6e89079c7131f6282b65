@@ -1,0 +1,9 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"LuminPlatformEditor": "UE4Editor-LuminPlatformEditor.dll",
+		"LuminRuntimeSettings": "UE4Editor-LuminRuntimeSettings.dll",
+		"LuminTargetPlatform": "UE4Editor-LuminTargetPlatform.dll"
+	}
+}

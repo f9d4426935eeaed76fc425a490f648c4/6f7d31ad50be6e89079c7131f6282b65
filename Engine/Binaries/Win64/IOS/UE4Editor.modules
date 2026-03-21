@@ -1,0 +1,10 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"IOSPlatformEditor": "UE4Editor-IOSPlatformEditor.dll",
+		"IOSRuntimeSettings": "UE4Editor-IOSRuntimeSettings.dll",
+		"IOSTargetPlatform": "UE4Editor-IOSTargetPlatform.dll",
+		"TVOSTargetPlatform": "UE4Editor-TVOSTargetPlatform.dll"
+	}
+}

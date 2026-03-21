@@ -1,0 +1,12 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"BuildSettings": "UnrealHeaderTool-BuildSettings.dll",
+		"Core": "UnrealHeaderTool-Core.dll",
+		"CoreUObject": "UnrealHeaderTool-CoreUObject.dll",
+		"Json": "UnrealHeaderTool-Json.dll",
+		"Projects": "UnrealHeaderTool-Projects.dll",
+		"TraceLog": "UnrealHeaderTool-TraceLog.dll"
+	}
+}

@@ -1,0 +1,35 @@
+{
+	"BuildId": "8386587",
+	"Modules": 
+	{
+		"AppFramework": "UnrealInsights-AppFramework.dll",
+		"ApplicationCore": "UnrealInsights-ApplicationCore.dll",
+		"AssetRegistry": "UnrealInsights-AssetRegistry.dll",
+		"BuildSettings": "UnrealInsights-BuildSettings.dll",
+		"Core": "UnrealInsights-Core.dll",
+		"CoreUObject": "UnrealInsights-CoreUObject.dll",
+		"DesktopPlatform": "UnrealInsights-DesktopPlatform.dll",
+		"DirectoryWatcher": "UnrealInsights-DirectoryWatcher.dll",
+		"EditorStyle": "UnrealInsights-EditorStyle.dll",
+		"ImageWrapper": "UnrealInsights-ImageWrapper.dll",
+		"InputCore": "UnrealInsights-InputCore.dll",
+		"Json": "UnrealInsights-Json.dll",
+		"MessageLog": "UnrealInsights-MessageLog.dll",
+		"Messaging": "UnrealInsights-Messaging.dll",
+		"Projects": "UnrealInsights-Projects.dll",
+		"RenderCore": "UnrealInsights-RenderCore.dll",
+		"RHI": "UnrealInsights-RHI.dll",
+		"SandboxFile": "UnrealInsights-SandboxFile.dll",
+		"Settings": "UnrealInsights-Settings.dll",
+		"Slate": "UnrealInsights-Slate.dll",
+		"SlateCore": "UnrealInsights-SlateCore.dll",
+		"SlateReflector": "UnrealInsights-SlateReflector.dll",
+		"Sockets": "UnrealInsights-Sockets.dll",
+		"SourceCodeAccess": "UnrealInsights-SourceCodeAccess.dll",
+		"StandaloneRenderer": "UnrealInsights-StandaloneRenderer.dll",
+		"TraceAnalysis": "UnrealInsights-TraceAnalysis.dll",
+		"TraceInsights": "UnrealInsights-TraceInsights.dll",
+		"TraceLog": "UnrealInsights-TraceLog.dll",
+		"TraceServices": "UnrealInsights-TraceServices.dll"
+	}
+}
